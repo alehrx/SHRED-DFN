@@ -1,0 +1,80 @@
+# paper.mplstyle
+# Style of the paper figures, matched to the TikZ figures of the paper (paper/figures): Latin Modern (Computer Modern) text at final
+# size: panel titles 9 pt, axis labels 8 pt, ticks, legends and annotations 7 pt (TITLE, LABEL, SMALL in
+# the scripts), as the elsarticle text, the colours of paper/figures/colors.tex, thin axes, outward ticks, no minor ticks, no frames, editable text
+# in PDF and SVG. Figures are drawn at their printed width (Elsevier: 90 mm single column,
+# 140 mm one and a half columns, 190 mm double column).
+
+# ---- Fonts ---------------------------------------------------------------
+font.family            : Latin Modern Roman, STIXGeneral     # STIX only for glyphs LM lacks (Greek mu)
+font.size              : 8
+axes.labelsize         : 8
+axes.titlesize         : 9
+xtick.labelsize        : 7
+ytick.labelsize        : 7
+legend.fontsize        : 7
+legend.title_fontsize  : 7
+mathtext.fontset       : cm
+mathtext.fallback      : stix                               # glyphs cm lacks (mu in "x (μm)")
+mathtext.default       : it
+
+# ---- Colours: purple (ROM), near black (DFN), grey, vermilion (LDP), then the three fields ----
+axes.prop_cycle        : cycler('color', ['6A3D9A', '2B2B2B', '8C8C8C', 'D55E00', 'B4372B', '23804A', '0072B2'])
+axes.edgecolor         : 2B2B2B
+axes.labelcolor        : 2B2B2B
+xtick.color            : 2B2B2B
+ytick.color            : 2B2B2B
+text.color             : 2B2B2B
+
+# ---- Lines & markers -----------------------------------------------------
+lines.linewidth        : 1.0
+lines.markersize       : 3
+errorbar.capsize       : 1.5
+patch.linewidth        : 0.5
+hatch.linewidth        : 0.4
+
+# ---- Axes ----------------------------------------------------------------
+axes.linewidth         : 0.6
+axes.spines.top        : False
+axes.spines.right      : False
+axes.xmargin           : 0.0
+axes.ymargin           : 0.04
+axes.titlepad          : 4
+axes.labelpad          : 2.5
+axes.titlelocation     : left
+axes.grid              : False
+
+# ---- Ticks ---------------------------------------------------------------
+xtick.direction        : out
+ytick.direction        : out
+xtick.minor.visible    : False
+ytick.minor.visible    : False
+xtick.major.size       : 2.5
+ytick.major.size       : 2.5
+xtick.minor.size       : 1.5
+ytick.minor.size       : 1.5
+xtick.major.width      : 0.6
+ytick.major.width      : 0.6
+xtick.minor.width      : 0.5
+ytick.minor.width      : 0.5
+xtick.major.pad        : 2
+ytick.major.pad        : 2
+
+# ---- Legend --------------------------------------------------------------
+legend.frameon         : False
+legend.handlelength    : 1.6
+legend.handletextpad   : 0.5
+legend.borderaxespad   : 0.3
+legend.columnspacing   : 1.2
+legend.labelspacing    : 0.35
+
+# ---- Layout & saving -----------------------------------------------------
+figure.constrained_layout.h_pad : 0.03
+figure.constrained_layout.w_pad : 0.03
+figure.constrained_layout.hspace : 0.04
+figure.constrained_layout.wspace : 0.04
+savefig.dpi            : 600
+savefig.bbox           : tight
+savefig.pad_inches     : 0.02
+pdf.fonttype           : 42
+svg.fonttype           : none

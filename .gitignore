@@ -1,0 +1,17 @@
+# simulated training set (scripts/simulate.py); the test and calibration trajectories are kept
+data/*/train/
+data/*/validation/
+# outputs of the scripts and of paper.ipynb; kept: the trained networks, the hyper-parameter search and results/measured/
+results/paper/
+results/OKane2022/*
+!results/OKane2022/rom_L300_s4[245].pt
+!results/OKane2022/window_L*_s42.pt
+!results/OKane2022/search.db
+!results/OKane2022/snapshots.npz
+__pycache__/
+.ipynb_checkpoints/
+# builds of the microcontroller code
+hil/build/
+hil/podekf/gen/*.bin
+hil/firmware/model_flash.h
+.pio/
